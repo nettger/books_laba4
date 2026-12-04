@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Глава — список для чтения</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="app">
+    <aside class="sidebar">
+      <header>
+        <p class="brand"><span class="brand-icon" aria-hidden="true">Г.</span> ГЛАВА</p>
+        <p class="eyebrow">ЛИЧНЫЙ ЧИТАТЕЛЬСКИЙ ДНЕВНИК</p>
+        <h1>Следующая<br>глава<span>.</span></h1>
+        <p class="subtitle">Книги, к которым хочется вернуться.</p>
+      </header>
+      <div class="illustration" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      <form id="book-form">
+        <label for="book-title">Новая книга</label>
+        <div class="input-row">
+          <input id="book-title" type="text" placeholder="Введите название" autocomplete="off">
+          <button class="primary" type="submit"><span aria-hidden="true">＋</span> Добавить книгу</button>
+        </div>
+        <p id="input-error" role="alert"></p>
+      </form>
+      <p class="sidebar-note">Одна книга — одна новая история.</p>
+    </aside>
+    <section class="workspace" aria-labelledby="collection-title">
+      <div class="section-heading"><p class="eyebrow">КОЛЛЕКЦИЯ / 01</p><h2 id="collection-title">Моя книжная полка</h2><p id="counter" aria-live="polite"></p></div>
+      <p id="warning" role="alert" hidden></p>
+      <nav class="filters" aria-label="Фильтры списка">
+        <button type="button" data-filter="all">Все</button>
+        <button type="button" data-filter="unread">К прочтению</button>
+        <button type="button" data-filter="read">Прочитано</button>
+      </nav>
+      <ul id="book-list"></ul>
+      <p id="empty" aria-live="polite"></p>
+    </section>
+  </main>
+</body>
+</html>
